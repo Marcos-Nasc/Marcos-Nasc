@@ -1,16 +1,35 @@
-## Hi there 👋
+<h1 align="center">Olá, eu sou o Marcos 👋</h1>
 
-<!--
-**Marcos-Nasc/Marcos-Nasc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Estudante de Ciência da Computação na Universidade Veiga de Almeida (UVA)
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📊 Linguagens mais usadas
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Marcos-Nasc&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+</p>
+
+## 📈 Estatísticas
+
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Marcos-Nasc&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Estatísticas do GitHub" />
+</p>
+
+## 🔥 Sequência de contribuições
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Marcos-Nasc&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" />
+</p>
+
+---
+
+## 🚀 Projetos em destaque
+
+<p align="center">
+  <a href="https://github.com/Marcos-Nasc/AI-Lead-Finder">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Marcos-Nasc&repo=AI-Lead-Finder&theme=tokyonight&hide_border=true" alt="AI Lead Finder" />
+  </a>
+</p>
